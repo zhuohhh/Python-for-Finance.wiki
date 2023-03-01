@@ -33,6 +33,7 @@
                           
   >   #create a figure that will contain our plot
     * myfig = fig.Figure(figsize=(5, 4))
+  
   > #add a subplot
     * myplot = myfig.add_subplot()
   
