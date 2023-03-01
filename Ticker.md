@@ -59,3 +59,51 @@
 * tk.Button(master=mywin, text="Plot Chart", command = PlotChart).pack(side=tk.TOP)
 * tk.Button(master=mywin, text="Quit Now", command= QuitNow).pack(side=tk.BOTTOM)
 * mywin.mainloop()
+
+#Use Pandas to read stock price data from a CSV file and plot on a window
+* import tkinter as tk
+* import pandas as pd
+* import matplotlib.figure as fig
+* import matplotlib.backends.backend_tkagg as bac
+* def PlotChart():
+    my_ticker = my_ticker_entry.get()
+    filename = my_ticker + '.csv'
+    my_data = pd.read_csv(filename, header=0, index_col='Date', parse_dates=True)
+    #print(type(mydata))
+    adjclose = my_data['Adj Close']
+    #adjclose = adjclose.drop(pd.date_range('2016-01-01', '2020-12-31'), errors='ignore')
+    #create a figure that will contain our plot
+    myfig = fig.Figure(figsize = (5, 4))
+  
+    #add a subplot
+    myplot = myfig.add_subplot()
+  
+    #plot the graph
+    myplot.plot(adjclose, color='red', marker='o', linestyle='solid', linewidth=1, markersize=2, label=my_ticker)
+    myplot.legend(loc='upper left')
+    myplot.set_xlabel('Year')
+    myplot.set_ylabel('Adj Close Price')
+    myplot.tick_params(axis='x', rotation=10)
+    
+    #create the Tkinter canvas containing the Matplotlib figure
+    mycanvas = bac.FigureCanvasTkAgg(myfig, master = mywin)
+    mycanvas.draw()
+  
+    #place the canvas on the Tkinter window
+    mycanvas.get_tk_widget().place(x=0, y=70)
+  
+*def QuitNow():
+    mywin.quit()
+    mywin.destroy()
+
+* mywin = tk.Tk()
+* mywin.geometry('500x500')
+* mywin.title('Plotting in Tkinter')
+* tk.Label(mywin, text = 'Ticker').pack(side=tk.TOP)
+* my_ticker_entry = tk.StringVar(mywin)
+* tk.Entry(mywin, textvariable = my_ticker_entry).pack(side=tk.TOP)
+* tk.Button(master=mywin, text="Plot My Chart", command = 
+* PlotChart).pack(side=tk.TOP)
+* tk.Button(master=mywin, text="Quit Now", command= QuitNow).pack(side=tk.BOTTOM)
+* mywin.mainloop()
+
