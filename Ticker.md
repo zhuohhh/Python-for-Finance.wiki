@@ -12,10 +12,10 @@
 * tk.Entry(my_win, textvariable = my_entry).place(x=100, y=50)
 # To create a function for destroy everything including the window itself
 * def my_exit():
-*     my_text = my_entry.get()
-*     print('The ticker is', my_text)
-*     my_win.destroy()
-*     return
+     my_text = my_entry.get()
+     print('The ticker is', my_text)
+     my_win.destroy()
+     return
 # To add an exit button to call the above function for exiting
 * tk.Button(my_win,text="Exit Now", command = my_exit).pack(side=tk.BOTTOM)
 # This is the main function of the window
