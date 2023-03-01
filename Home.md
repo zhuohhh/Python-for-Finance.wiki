@@ -35,17 +35,17 @@ Welcome to the Python-for-Finance wiki!
 * help(len)
 
 # String concatenation means combining multiple strings into one:
-b = "Motors"
-print('b =',b)
-c = a + b
-print('c = a + b =', c)
-c = a + " " + b
-print ('c = a + " " + b =', c)
-b = 123
-print('b =',b)
-c = a + b
-c = a + str(b)
-print ('c = a + str(b) =', c)
+* b = "Motors"
+* print('b =',b)
+* c = a + b
+* print('c = a + b =', c)
+* c = a + " " + b
+* print ('c = a + " " + b =', c)
+* b = 123
+* print('b =',b)
+* c = a + b
+* c = a + str(b)
+* print ('c = a + str(b) =', c)
 
 # Program Mode
 > python sample.01.program.py
@@ -57,7 +57,7 @@ print ('c = a + str(b) =', c)
 > python sample.01.ifthenelse.py
 
 # String substituion
-> a = 'Tesla'
-> b = 'Car'
-> c = "%s is my favorate %s" %(a, b)
-> c = "I hate %s %s" %(a, b)
+*  a = 'Tesla'
+*  b = 'Car'
+*  c = "%s is my favorate %s" %(a, b)
+*  c = "I hate %s %s" %(a, b)
