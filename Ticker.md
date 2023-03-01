@@ -1,7 +1,8 @@
 # Graphic user interface
 * import tkinter as tk
 # To open a new window
-* my_win = tk.Tk()
+* my_win = tk.Tk() #create a window
+* my_win.mainloop() #window exists
 * my_win.geometry('300x200')
 * my_win.title('My Window')
 # To add a text label on the window
