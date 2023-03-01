@@ -92,7 +92,7 @@ Welcome to the Python-for-Finance wiki!
 *  b = 'Car'
 *  c = "%s is my favorate %s" %(a, b)
 *  c = "I hate %s %s" %(a, b)
-
+# List
 > LIST stores a list of elements. Each element in a list can be changed or deleted and a new element can be added to the list. It can be an empty list: a = [], a list of numbers: a = [1,2,3] or a list of strings: 
 
 * fruits = ['apple', 'banana', 'cherry']
@@ -124,3 +124,12 @@ Welcome to the Python-for-Finance wiki!
 
 * for x in fruits:
      print(x)
+
+* #Lists in a list
+* a = ['GS', 100]
+* b = ['TSLA', 200]
+* c = [a, b]
+* del(c)
+* c = [['GS', 100], ['TSLA', 200]]
+* c[0]
+* c[0][1]
