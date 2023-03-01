@@ -48,7 +48,6 @@ Welcome to the Python-for-Finance wiki!
 * print ('c = a + str(b) =', c)
 
 # Function
-> python sample.01.function.py
 * def concat(string1, string2):
 *     newstring = string1 + string2
 *     print("a + b =", newstring)
@@ -72,7 +71,21 @@ Welcome to the Python-for-Finance wiki!
 
 
 # If-Then-Else
-> python sample.01.ifthenelse.py
+* def loveit(brand, stuff):
+*     if brand == 'Tesla':
+*         c = brand + " is my favorate " + stuff
+*     else:
+*         c = "I dislike " + brand + " " + stuff
+*     print (c)
+*     
+* a = "Ford"
+* b = "Motors"
+* loveit(a, b)
+
+* a = 'Tesla'
+* b = 'Car'
+* loveit(a, b)
+
 
 # String substituion
 *  a = 'Tesla'
