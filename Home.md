@@ -1,48 +1,13 @@
 Welcome to the Python-for-Finance wiki!
 
 # Intro to variables
-# Variable is a name that represents a value such as a number of a piece of text (string)
-age = 5
-age = age + 2
-age
-print(age)
-print('age =', age)
-
-color = "BLUE"
-color
-print(color)
-print("color=",color)
-
-# Variable name is case-sensitive
-print(AGE)
-print(COLOR)
-
-# Enter value to a variable using keyboard
-age = input("What is your age? ")
-print('Your age is =', age)
-
-# Type of the variable depends on its value
-a = 5
-a = 'Tesla'
-print('a =', a)
-# Intro to Variable and String
-# Python Interpreter
-a = 5
-a = a + 2
-a
-print(a)
-print('a =', a)
-
-# Variable name is case-sensitive
-print(A)
-
-# Quote Signs in Quote Signs
+> Quote Signs in Quote Signs
 print("Hello World!")
 print("Hello "my" World!")
 print("Hello 'my' World!")
 print("Hello \"my\" World!")
 
-# Type of the variable depends on its value
+> Type of the variable depends on its value
 a = 5
 a = 'Tesla'
 print('a =', a)
@@ -94,7 +59,7 @@ print ('c = a + str(b) =', c)
 # If-Then-Else
 > python sample.01.ifthenelse.py
 
-*****# String substituion******
+# String substituion
 a = 'Tesla'
 b = 'Car'
 c = "%s is my favorate %s" %(a, b)
