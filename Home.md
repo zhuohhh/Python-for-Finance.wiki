@@ -133,3 +133,88 @@ Welcome to the Python-for-Finance wiki!
 * c = [['GS', 100], ['TSLA', 200]]
 * c[0]
 * c[0][1]
+# Sort the elements in a list 
+* a = ['GS', 'JNJ', 'V', 'TSLA']
+* b = sorted(a)
+* b = sorted(a, reverse=True)
+* b = sorted(a, key=len)
+* def Lastletter(s): return s[-1]
+* b = sorted(a, key=Lastletter)
+
+# How to split a sentence into word elements in a list:
+* c = 'Python is very easy to learn'
+* d = c.split(' ')
+
+# How to combine the word elements in a list to construct a sentence:
+* a = ['Python', 'is', 'very', 'easy', 'to', 'learn']
+* b = ','.join(a)
+* c = " ".join(a)
+
+# Random number generator
+import random as rd
+* rd.randint(0, 10)
+* words_list = ['Python', 'is', 'very', 'easy', 'to', 'learn']
+* list_count = len(words_list)
+* rand_id = rd.randint(0, list_count - 1)
+* rand_word = words_list[rand_id]
+* for i in range(10): print(words_list[rd.randint(0, list_count - 1)])
+
+# Tuple 
+> is a fixed list (can not be modifed after creation)
+* a = ('GS', 'JNJ', 'V', 'TSLA')
+* print(a[3])
+* a.append('PFE')
+* del(a[3])
+* new_tuples = sorted(tuples, key=last_elem) #tuple排序
+
+# Dictionary
+* a = {'GS':10, 'JNJ':50, 'V':100, 'TSLA':200}
+* print("Price of TSLA =", a['TSLA'])
+* a['TSLA'] = 500
+* print("Price of TSLA =", a['TSLA'])
+* del(a['TSLA'])
+* print("Price of TSLA =", a['TSLA'])
+* a['PFE'] = 30
+* print(a)
+
+* 'TSLA' in a #True
+* 'PFE' in a #False
+* a.keys()
+* a.values()
+
+* def smtm(p):
+    for stock in p:
+        print(stock, p[stock][0], "shares: price =", p[stock][1])
+    return
+* p = {'APPL': [100, 11], 'GS': [200, 12], 'JNJ': [300, 13], 'TSLA': [400, 14]}
+* smtm(p)
+#多个key
+* mydict = {'APPL': [100, 11], 'GS': [200, 22], 'JNJ': [300, 33], 'TSLA': [400, 44]}
+
+* APPL	100	11
+* GS	200	22
+* JNJ	300	33
+* TSLA	400	44
+
+* You can get the list of keys or values of the dictionary:
+* mydictkeylist = list(mydict.keys())
+* mydictvaluelist = list(mydict.values())
+
+* To iterate over a list:
+* for i in mylist:
+*     print(i)
+
+* To iterate over a dict:
+* for i in mydict:
+*     print(mydict)
+
+* for i in mydict:
+*     print(mydict[i])
+
+* for i in mydict:
+*     print(mydict[i][0])
+
+* for i in mydict:
+*     print(mydict[i][1])
+
+
