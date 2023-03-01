@@ -34,7 +34,7 @@ Welcome to the Python-for-Finance wiki!
 # Find details about a function
 * help(len)
 
-# String concatenation means combining multiple strings into one:
+# String concatenation
 * b = "Motors"
 * print('b =',b)
 * c = a + b
@@ -44,14 +44,32 @@ Welcome to the Python-for-Finance wiki!
 * b = 123
 * print('b =',b)
 * c = a + b
-* c = a + str(b)
+* c = a + str(b)   #转换为字符串
 * print ('c = a + str(b) =', c)
-
-# Program Mode
-> python sample.01.program.py
 
 # Function
 > python sample.01.function.py
+* def concat(string1, string2):
+*     newstring = string1 + string2
+*     print("a + b =", newstring)
+
+* def concat_space(string1, string2):
+*     newstring = string1 + " " + string2
+*     print("a + space + b =", newstring)
+
+* def concat_num(string1, number2):
+*     newstring = string1 + str(number2)
+*     print("a + c =", newstring)
+#使用上定义函数
+* a = "Ford"
+* b = 'Motors'
+* concat(a,b)
+* concat_space(a,b)
+* c = 123
+* d = "123"
+* concat_num(a,c)
+* concat_num(a,d)
+
 
 # If-Then-Else
 > python sample.01.ifthenelse.py
