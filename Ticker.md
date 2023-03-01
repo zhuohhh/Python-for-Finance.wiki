@@ -60,20 +60,20 @@
 * tk.Button(master=mywin, text="Quit Now", command= QuitNow).pack(side=tk.BOTTOM)
 * mywin.mainloop()
 
-#Use Pandas to read stock price data from a CSV file and plot on a window
+# Use Pandas to read stock price data from a CSV file and plot on a window
 * import tkinter as tk
 * import pandas as pd
 * import matplotlib.figure as fig
 * import matplotlib.backends.backend_tkagg as bac
 * def PlotChart():
-    my_ticker = my_ticker_entry.get()
-    filename = my_ticker + '.csv'
-    my_data = pd.read_csv(filename, header=0, index_col='Date', parse_dates=True)
-    #print(type(mydata))
-    adjclose = my_data['Adj Close']
-    #adjclose = adjclose.drop(pd.date_range('2016-01-01', '2020-12-31'), errors='ignore')
-    #create a figure that will contain our plot
-    myfig = fig.Figure(figsize = (5, 4))
+     my_ticker = my_ticker_entry.get()
+     filename = my_ticker + '.csv'
+     my_data = pd.read_csv(filename, header=0, index_col='Date', parse_dates=True)
+     #print(type(mydata))
+     adjclose = my_data['Adj Close']
+     #adjclose = adjclose.drop(pd.date_range('2016-01-01', '2020-12-31'), errors='ignore')
+     #create a figure that will contain our plot
+     myfig = fig.Figure(figsize = (5, 4))
   
     #add a subplot
     myplot = myfig.add_subplot()
