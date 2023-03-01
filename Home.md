@@ -6,35 +6,33 @@ Welcome to the Python-for-Finance wiki!
 * print("Hello 'my' World!")
 * print("Hello \"my\" World!")
 
-# Type of the variable depends on its value
-a = 5
-a = 'Tesla'
-print('a =', a)
-a[0]		->	 Tesla
-a[4]		->	 01234
 # String Slice
-a[1:3]
-a[1:]
-a[:3]
-a[:]
-a[-1]
-a[-4:-2]	->	 Tesla
-a[-4:]		->	-54321
-a[:-2]
+* a = 'Tesla'
+* print('a =', a)
+* a[0]		->	 Tesla
+* a[4]		->	 01234
+* a[1:3]
+* a[1:]
+* a[:3]
+* a[:]
+* a[-1]
+* a[-4:-2]	->	 Tesla
+* a[-4:]		->	-54321
+* a[:-2]
 
 # Build-in functions for string
-b = a.lower()
-a.upper()
-b = a.find("s")
-a.find("T")
-a.find("t")
-b = len(a)
-print('len(a) =', b)
-a.replace('e','E')
-b = a.replace('Te','Ford')
+* b = a.lower() 
+* a.upper()
+* b = a.find("s")
+* a.find("T")
+* a.find("t")
+* b = len(a)
+* print('len(a) =', b)
+* a.replace('e','E')
+* b = a.replace('Te','Ford')
 
 # Find details about a function
-help(len)
+* help(len)
 
 # String concatenation means combining multiple strings into one:
 b = "Motors"
@@ -59,7 +57,7 @@ print ('c = a + str(b) =', c)
 > python sample.01.ifthenelse.py
 
 # String substituion
-a = 'Tesla'
-b = 'Car'
-c = "%s is my favorate %s" %(a, b)
-c = "I hate %s %s" %(a, b)
+> a = 'Tesla'
+> b = 'Car'
+> c = "%s is my favorate %s" %(a, b)
+> c = "I hate %s %s" %(a, b)
