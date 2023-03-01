@@ -92,3 +92,14 @@ Welcome to the Python-for-Finance wiki!
 *  b = 'Car'
 *  c = "%s is my favorate %s" %(a, b)
 *  c = "I hate %s %s" %(a, b)
+
+# LIST stores a list of elements. Each element in a list can be changed or deleted and a new element can be added to the list. It can be an empty list: a = [], a list of numbers: a = [1,2,3] or a list of strings: 
+
+* fruits = ['apple', 'banana', 'cherry']
+* print(fruits[0])
+* print(fruits[1])
+* print(fruits[2])
+# FOR loop is used when you have a block of code (such as print) which you want to repeat a fixed number of times. With the for loop we can execute a set of statements, once for each item in a list:
+
+* for x in fruits:
+*     print(x)
