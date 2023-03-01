@@ -141,11 +141,11 @@ Welcome to the Python-for-Finance wiki!
 * def Lastletter(s): return s[-1]
 * b = sorted(a, key=Lastletter)
 
-# How to split a sentence into word elements in a list:
+# Split a sentence into word elements in a list:
 * c = 'Python is very easy to learn'
 * d = c.split(' ')
 
-# How to combine the word elements in a list to construct a sentence:
+# Combine the word elements in a list to construct a sentence:
 * a = ['Python', 'is', 'very', 'easy', 'to', 'learn']
 * b = ','.join(a)
 * c = " ".join(a)
@@ -157,7 +157,8 @@ import random as rd
 * list_count = len(words_list)
 * rand_id = rd.randint(0, list_count - 1)
 * rand_word = words_list[rand_id]
-* for i in range(10): print(words_list[rd.randint(0, list_count - 1)])
+* for i in range(10): 
+     print(words_list[rd.randint(0, list_count - 1)])
 
 # Tuple 
 > is a fixed list (can not be modifed after creation)
