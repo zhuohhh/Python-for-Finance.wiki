@@ -66,31 +66,31 @@
 * import matplotlib.figure as fig
 * import matplotlib.backends.backend_tkagg as bac
 * def PlotChart():
-     my_ticker = my_ticker_entry.get()
-     filename = my_ticker + '.csv'
-     my_data = pd.read_csv(filename, header=0, index_col='Date', parse_dates=True)
-     #print(type(mydata))
-     adjclose = my_data['Adj Close']
-     #adjclose = adjclose.drop(pd.date_range('2016-01-01', '2020-12-31'), errors='ignore')
-     #create a figure that will contain our plot
-     myfig = fig.Figure(figsize = (5, 4))
+*      my_ticker = my_ticker_entry.get()
+*      filename = my_ticker + '.csv'
+*      my_data = pd.read_csv(filename, header=0, index_col='Date', parse_dates=True)
+*      #print(type(mydata))
+*      adjclose = my_data['Adj Close']
+*      #adjclose = adjclose.drop(pd.date_range('2016-01-01', '2020-12-31'), errors='ignore')
+*      #create a figure that will contain our plot
+*      myfig = fig.Figure(figsize = (5, 4))
   
-    #add a subplot
-    myplot = myfig.add_subplot()
+*      #add a subplot
+*      myplot = myfig.add_subplot()
   
-    #plot the graph
-    myplot.plot(adjclose, color='red', marker='o', linestyle='solid', linewidth=1, markersize=2, label=my_ticker)
-    myplot.legend(loc='upper left')
-    myplot.set_xlabel('Year')
-    myplot.set_ylabel('Adj Close Price')
-    myplot.tick_params(axis='x', rotation=10)
-    
-    #create the Tkinter canvas containing the Matplotlib figure
-    mycanvas = bac.FigureCanvasTkAgg(myfig, master = mywin)
-    mycanvas.draw()
-  
-    #place the canvas on the Tkinter window
-    mycanvas.get_tk_widget().place(x=0, y=70)
+*      #plot the graph
+*      myplot.plot(adjclose, color='red', marker='o', linestyle='solid', linewidth=1, markersize=2, label=my_ticker)
+*      myplot.legend(loc='upper left')
+*      myplot.set_xlabel('Year')
+*      myplot.set_ylabel('Adj Close Price')
+*      myplot.tick_params(axis='x', rotation=10)
+*     
+*      #create the Tkinter canvas containing the Matplotlib figure
+*      mycanvas = bac.FigureCanvasTkAgg(myfig, master = mywin)
+*      mycanvas.draw()
+*   
+*      #place the canvas on the Tkinter window
+*      mycanvas.get_tk_widget().place(x=0, y=70)
   
 *def QuitNow():
     mywin.quit()
