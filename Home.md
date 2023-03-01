@@ -1,13 +1,12 @@
 Welcome to the Python-for-Finance wiki!
 
-# Intro to variables
-> Quote Signs in Quote Signs
+# Quote Signs in Quote Signs
 print("Hello World!")
 print("Hello "my" World!")
 print("Hello 'my' World!")
 print("Hello \"my\" World!")
 
-> Type of the variable depends on its value
+#Type of the variable depends on its value
 a = 5
 a = 'Tesla'
 print('a =', a)
